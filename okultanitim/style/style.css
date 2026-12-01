@@ -12,3 +12,16 @@
     color: white;
     border-radius: 10px;
 }
+#header>h1{
+    margin: 0;
+}
+nav{padding-bottom: 5px;
+margin-bottom:5px;}
+nav>a{
+    text-decoration: none;
+    color:white;font-size: 18px;
+    margin-right:10px;
+}
+nav>a:visited{color:white;font-size: 18px;}
+nav>a:hover{color:rgb(236, 217, 217);font-size: 18px;}
+nav>a:active{color:rgb(91, 233, 179);font-size: 18px;}
