@@ -1,0 +1,21 @@
+#container{
+    width: 90%;
+    height: 800px;
+    border: 3px solid;
+    border-radius: 10px;
+    color: aqua;
+    background-color: antiquewhite;
+    margin: auto;
+}
+header{
+    width: 90%;
+    height: 80px;
+    margin: 10px auto;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: darkblue;
+    color: white 
+}
+h1{
+    margin: 0px;
+}
