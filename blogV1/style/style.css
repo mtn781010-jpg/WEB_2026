@@ -19,16 +19,43 @@ header{
 h1{
     margin: 0px;
 }
+
 nav ul{
     list-style-type: none;
     display: flex;
     gap: 10px;
 }
 nav ul li{
-
+    background-color: rgb(62, 62, 129);
+    padding: 10px;
+    flex: 1;
+    text-align: center;
+    border-radius: 5px;
 }
+
+
+nav ul li:hover{
+    background-color: orange;
+}
+
+
+
+
+
 nav ul li a {
+    text-decoration: none;
     color: white;
+    display: block;
+
     
-    
+}
+#tanitim{
+    width: 97%;
+    height: 90px;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(175, 212, 214);
+    color: rgb(0, 0, 0) 
+
 }
