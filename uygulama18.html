@@ -2,65 +2,66 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>İç İçe Dikdörtgenler</title>
+    <body>
 
-<style>
-body {
-    background-color:antiquewhite;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-}
-
-.mavi {
-    width: 700px;
-    height: 600px;
-    background:blue;
-    border: 10px solid black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.yesil {
-    width: 550px;
-    height: 425px;
-    background: green;
-    border: 10px solid black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.sari {
-    width: 300px;
-    height: 260px;
-    background:yellow;
-    border: 10px solid black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.kirmizi {
-    width: 200px;
-    height: 120px;
-    background:red;
-    border: 10px solid black;
-}
-</style>
-</head>
-
-<body>
-
-<div class="mavi">
-    <div class="yesil">
-        <div class="sari">
-            <div class="kirmizi"></div>
+<div class="kutu kutu1">
+    <div class="kutu kutu2">
+        <div class="kutu kutu3">
+            <div class="kutu kutu4"></div>
         </div>
     </div>
 </div>
 
 </body>
+
+
+<style>
+                body{background-color: cornsilk;
+                    display:flex;
+                    align-items: center;
+                    justify-content: center;
+                    height: 100vh;
+                  }
+                
+                  .kutu{
+                    border:8px solid black;
+                    width:60%;
+                    margin:auto;
+                    height:65%;
+                    display:flex;
+                    align-items: center;
+                  }
+                .kutu1{background-color: #0b19d8;}
+                .kutu2{background-color: #2ada06;}
+                .kutu3{background-color: #e7eb08;}
+                .kutu4{background-color: #da0c27;}
+             @media screen and (max-width: 1200px) {
+            #div1{display:flex;}
+            #div2{display:flex;}
+            #div3{display:flex;}
+            #div4{display:flex;}
+        }
+        @media screen and (max-width: 1000px) {
+            #div1{display:flex;}
+            #div2{display:flex;}
+            #div3{display:flex;}
+            #div4{display:none;}
+        }
+        @media screen and (max-width: 800px) {
+            #div1{display:flex;}
+            #div2{display:flex;}
+            #div3{display:none;}
+            #div4{display:none;}
+        }
+        @media screen and (max-width: 600px) {
+            #div1{display:flex;}
+            #div2{display:none;}
+            #div3{display:none;}
+            #div4{display:none;}
+        }
+
+</style>
+</head>
+
+
 </html>
