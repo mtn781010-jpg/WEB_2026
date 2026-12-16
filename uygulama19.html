@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <title></title>
+    </head>
+
+    <body>
+        <div id="dis">
+    <div id="orta">
+        <div id="ic">
+            <div id="enic"></div>
+        </div>
+    </div>
+</div>
+        
+    </body>
+    <style>
+        body{ background-color: antiquewhite;}
+
+        .dis{
+        width: min(540px, calc(100vw - 30px));
+        box-sizing: border-box;
+        height: 410px;
+        background-color: #0b19d8;
+        border: 7px solid black;
+        margin: 40px auto;
+        display: flex;
+        margin: auto;
+        }
+        .orta{
+        width: 420px;
+        height: 310px;
+        background-color: #2ada06;
+        border: 7px solid black;
+        margin: 40px auto;
+        display: flex;
+        margin: auto;
+        }
+        .ic{
+        width: 280px;
+        height: 210px;
+        background-color: #e7eb08;
+        border: 7px solid black;
+        margin: 40px auto;
+        display: flex;
+        margin: auto;
+        } 
+        .enic{
+        width: 160px;
+        height: 100px;
+        background-color: #da0c27;
+        border: 7px solid black;
+        margin: 40px auto;
+        display: flex;
+        margin: auto;
+        }
+        div{text-align: center;}
+
+        @media (max-width: 650px){
+            .enic{display: none;}
+        }
+        @media (max-width: 600px){
+            .ic{display: none;}
+        }
+        @media (max-width: 550px){
+            .orta{display: none;}          
+        }
+        @media (max-width: 500px){
+            .dis{display: none;}
+        }
+
+    </style>
+</html>
