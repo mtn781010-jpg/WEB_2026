@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+function darkMode(){
+    document.getElementsByTagName("body")[0].style.color="white";
+    document.getElementsByTagName("body")[0].style.backgroundColor="black";
+    document.getElementById("yazi").innerText="ŞU AN DARKMOD DAYIM"
+}
+function lightMode(){
+    document.getElementsByTagName("body")[0].style.color="black";
+    document.getElementsByTagName("body")[0].style.backgroundColor="white";
+     document.getElementById("yazi").innerText="ŞU AN LİGHTMOD DAYIM"
+}
+
+        </script>
+    </head>
+    <body>
+        KARABÜK MESLEKİ VE ANADOLU LİSESİ
+ <button type="button" onclick="darkMode()">Gece Modu</button>
+<button type="button" onclick="lightMode()">Gündüz Modu</button>
+        
+
+
+        <span id="yazi"></span>
+    </body>
+</html>
