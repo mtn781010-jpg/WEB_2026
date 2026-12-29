@@ -1,9 +1,18 @@
 .kart{
     width: 400px;
-    height :30px;
-    border: 1px solid rgb(red green blue / alpha);
+    height :300px;
+    border: 1px solid darkblue;
     background-color: beige;
     text-align: center;
-    display: flex;
+    display: block;
     border-radius: 10px;
+    margin:auto;
+}
+.basarili{background-color: aquamarine;}
+.basarisiz{background-color: rgb(173, 40, 47);}
+
+.kart {
+    width:80%;
+    margin:10px auto;
+    text-align: left;
 }
