@@ -1,0 +1,9 @@
+.kart{
+    width: 400px;
+    height :30px;
+    border: 1px solid rgb(red green blue / alpha);
+    background-color: beige;
+    text-align: center;
+    display: flex;
+    border-radius: 10px;
+}
